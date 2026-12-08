@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Vela">
+  <rect width="32" height="32" fill="#F3EEE6"/>
+  <rect width="5" height="32" fill="#6E2433"/>
+  <path d="M11 25 V14.2C11 10.2 21 10.2 21 14.2V25" fill="none" stroke="#6E2433" stroke-width="1.4"/>
+  <circle cx="16" cy="13.2" r="1.15" fill="#8C6E3F"/>
+</svg>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar-IQ" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الصفحة غير موجودة — ڤيلا كونتنت</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #f3eee6;
+      color: #1c1612;
+      font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+      line-height: 1.7;
+    }
+    .spine { position: fixed; inset-block: 0; inset-inline-start: 0; width: 0.7rem; background: #6e2433; }
+    main { padding: 12vh 8vw 8vh; padding-inline-start: calc(8vw + 0.7rem); max-width: 40rem; }
+    p.kicker { color: #6e2433; font-size: 0.85rem; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.25; margin: 0.4rem 0 0.8rem; }
+    a { color: #6e2433; }
+  </style>
+</head>
+<body>
+  <div class="spine" aria-hidden="true"></div>
+  <main>
+    <p class="kicker">ڤيلا كونتنت</p>
+    <h1>هذه الورقة ليست في العدد.</h1>
+    <p>الصفحة التي طلبتموها غير موجودة.</p>
+    <p><a id="home" href="./">العودة إلى الورقة الأولى</a></p>
+  </main>
+  <script>
+    (function () {
+      var link = document.getElementById("home");
+      var parts = location.pathname.split("/").filter(Boolean);
+      if (location.hostname.endsWith("github.io") && parts.length) {
+        link.setAttribute("href", "/" + parts[0] + "/");
+      }
+    })();
+  </script>
+</body>
+</html>
