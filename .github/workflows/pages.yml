@@ -33,10 +33,10 @@ jobs:
             --exclude '_site' \
             ./ _site/
 
+      # Pages must already be set to "GitHub Actions" in the repo settings.
+      # GITHUB_TOKEN cannot create the Pages site; that needs a one-time admin step.
       - name: Setup Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

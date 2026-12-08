@@ -2,7 +2,9 @@
 
 موقع تعريفي ثابت لڤيلا كونتنت، استوديو محتوى عن بُعد لصالونات وعيادات التجميل في بغداد. العربية هي الأصل، والإنجليزية تبديل في الصفحة نفسها. الاتجاه من اليمين مع خصائص CSS المنطقية.
 
-النشر: [https://Yousuf7wise.github.io/vela-content/](https://Yousuf7wise.github.io/vela-content/) عبر GitHub Actions عند الدفع إلى `main`.
+النشر المستهدف: [https://Yousuf7wise.github.io/vela-content/](https://Yousuf7wise.github.io/vela-content/) عبر GitHub Actions عند الدفع إلى `main`.
+
+مرة واحدة، من حساب يملك إدارة المستودع: [Settings → Pages](https://github.com/Yousuf7wise/vela-content/settings/pages) واجعلوا Source هي **GitHub Actions**، ثم أعيدوا تشغيل workflow «Deploy to GitHub Pages». رمز `GITHUB_TOKEN` لا يستطيع إنشاء موقع Pages بنفسه.
 
 ## معاينة محلية
 
