@@ -90,7 +90,7 @@
   if (!form) return;
 
   var status = document.getElementById("form-status");
-  var wa = document.body.getAttribute("data-wa") || "9647700000000";
+  var wa = document.body.getAttribute("data-wa") || "9647832663610";
 
   function setError(id, message) {
     var input = document.getElementById(id);

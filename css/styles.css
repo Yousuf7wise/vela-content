@@ -1205,9 +1205,18 @@ html[lang="en"] .watermark {
 }
 
 .channel-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38em;
   font-size: clamp(2rem, 5vw, 3.1rem);
   line-height: 1.15;
   transition: color 0.35s ease;
+}
+
+.channel-icon {
+  width: 0.62em;
+  height: 0.62em;
+  flex: none;
 }
 
 .channel-meta {
